@@ -21,6 +21,7 @@ Since 2024, I have been pursuing my Master’s degree at the School of Computer 
 
 
 # 🔥 News
+- *2026.06*: &nbsp;🎉🎉 My paper has been accepted by Tsinghua Science and Technology. 
 - *2026.05*: &nbsp;🎉🎉 Our paper was awarded the Grand Prize for Excellent Paper at the 9th Academic Conference on Intelligent Optimization and Scheduling.
 - *2025.12*: &nbsp;🎉🎉 My first paper has been accepted by IEEE Transactions on Evolutionary Computation. 
 - *2025.12*: &nbsp;🎉🎉 Our paper won the Third Prize for Excellent Paper at the 8th Academic Conference on Intelligent Manufacturing Systems Engineering.
@@ -29,7 +30,9 @@ Since 2024, I have been pursuing my Master’s degree at the School of Computer 
 
 **Journal Papers**
 
-1. Fuqing Zhao, **Cheng Zhao**, Ling Wang, Hongyan Sang."[A Deep Reinforcement Learning Framework Assisted by Genetic Programming for Dynamic Flexible Job Shop Scheduling.](https://ieeexplore.ieee.org/document/11317967)" IEEE Transactions on Evolutionary Computation, 2025. DOI:10.1109/TEVC.2025.3649289.[[Code](https://github.com/zhao450/KNSGAII-ES)]
+1. Fuqing Zhao, **Cheng Zhao**, Ling Wang, Hongyan Sang."[A Deep Reinforcement Learning Framework Assisted by Genetic Programming for Dynamic Flexible Job Shop Scheduling.](https://ieeexplore.ieee.org/document/11317967)" IEEE Transactions on Evolutionary Computation, 2025. DOI:10.1109/TEVC.2025.3649289.[[Code](https://github.com/zhao450/TDRL-BCMTGP/tree/master)]
+
+2. Fuqing Zhao, **Cheng Zhao**, Tianpeng Xu, Ningning Zhu, Houbin Song."[Closed-Loop LLM-Based Hyperparameter Control for Evolutionary Algorithm in Hybrid Flow Shop Scheduling of Electrolytic Aluminum Production.](https://ieeexplore.ieee.org/document/11317967)" Tsinghua Science and Technology, 2026. DOI:10.26599/TST.2026.9010067.[[Code](https://github.com/zhao450/LLM-TLSGA)]
 
 <div class='paper-box-text' markdown="1">
 **Competition Works**
