@@ -32,7 +32,7 @@ Since 2024, I have been pursuing my Master’s degree at the School of Computer 
 
 1. Fuqing Zhao, **Cheng Zhao**, Ling Wang, Hongyan Sang."[A Deep Reinforcement Learning Framework Assisted by Genetic Programming for Dynamic Flexible Job Shop Scheduling.](https://ieeexplore.ieee.org/document/11317967)" IEEE Transactions on Evolutionary Computation, 2025. DOI:10.1109/TEVC.2025.3649289.[[Code](https://github.com/zhao450/TDRL-BCMTGP/tree/master)]
 
-2. Fuqing Zhao, **Cheng Zhao**, Tianpeng Xu, Ningning Zhu, Houbin Song."[Closed-Loop LLM-Based Hyperparameter Control for Evolutionary Algorithm in Hybrid Flow Shop Scheduling of Electrolytic Aluminum Production.](https://ieeexplore.ieee.org/document/11317967)" Tsinghua Science and Technology, 2026. DOI:10.26599/TST.2026.9010067.[[Code](https://github.com/zhao450/LLM-TLSGA)]
+2. Fuqing Zhao, **Cheng Zhao**, Tianpeng Xu, Ningning Zhu, Houbin Song."[Closed-Loop LLM-Based Hyperparameter Control for Evolutionary Algorithm in Hybrid Flow Shop Scheduling of Electrolytic Aluminum Production.](https://www.sciopen.com/article/10.26599/TST.2026.9010067)" Tsinghua Science and Technology, 2026. DOI:10.26599/TST.2026.9010067.[[Code](https://github.com/zhao450/LLM-TLSGA)]
 
 <div class='paper-box-text' markdown="1">
 **Competition Works**
