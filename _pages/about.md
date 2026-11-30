@@ -60,3 +60,5 @@ Since 2024, I have been pursuing my Master’s degree at the School of Computer 
 - *2026.05*, Gave an oral presentation titled “A Deep Reinforcement Learning Framework Assisted by Genetic Programming for Dynamic Flexible Job Shop Scheduling” at the 9th Academic Conference on Intelligent Optimization and Scheduling.
 - *2025.12*, Gave an oral presentation titled “An Evolutionary Algorithm Assisted by Large Language Models for Hybrid Flow Shop Scheduling in the Aluminum Industry” at the 8th Academic Conference on Intelligent Manufacturing Systems Engineering.
 
+<a href="{{ '/files/赵程-简历.pdf' | relative_url }}" target="_blank" rel="noopener">Preview my CV</a> in a new tab and download it from the PDF viewer.
+
